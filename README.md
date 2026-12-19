@@ -1,0 +1,1 @@
+# Automato-Celular-2026.2
